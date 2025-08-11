@@ -45,7 +45,7 @@ The server supports three transport modes determined by environment variables:
 3. **STDIO** (default) - Standard input/output for CLI usage
 
 ### Environment Configuration
-- Create `.dev.vars` from `.dev.vars.example` for local development
+- Create `.env` for local development
 - Key variables: `GITLAB_AUTH_COOKIE_PATH`, `GITLAB_READ_ONLY_MODE`, `USE_PIPELINE`
 - Proxy support via `HTTP_PROXY`/`HTTPS_PROXY` environment variables
 

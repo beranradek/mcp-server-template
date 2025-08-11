@@ -6,40 +6,23 @@
 
 - Node.js and npm installed
 
-### Preparation
+### Creating your own MCP server
 
-1. Install dependencies:
+1. Install project dependencies:
    npm install
 
-2. Set up your environment:
-   # Create environment template (if needed)
-   cp .env.example .env
-   # Edit .env with your configuration
+2. Read CLAUDE.md for MCP development commands and rules.
 
 3. Start building your MCP server:
-   # 1. Edit product_requirements/PRODUCT_REQUIREMENTS.md with your server requirements
-   # 2. Generate PRP: /prp-mcp-create product_requirements/PRODUCT_REQUIREMENTS.md
-   # 3. Execute PRP: /prp-mcp-execute product_requirements/generated_prp.md
 
-4. Development workflow:
-   # Run tests
-   npm test
-   
-   # Start development server
-   npm run dev
-   
-   # Build for production
-   npm run build
-
-5. Read the documentation:
-   # Check CLAUDE.md for MCP development rules
+   1. Fill in requirements/REQUIREMENTS.md with your custom MCP server requirements
+   2. Generate PRP (product requirements prompt): `/prp-mcp-create requirements/REQUIREMENTS.md`
+   3. Execute AI autocoding by executing generated prompt by an AI agent: `/prp-mcp-execute requirements/generated_prp.md`
 
 🔗 Useful Resources:
    - MCP Specification: https://spec.modelcontextprotocol.io/
    - Examples: See examples/ directory
    - Testing: See tests/ directory
-
-Happy MCP server building!
 
 ### Test and Deploy
 
@@ -49,7 +32,7 @@ Connect to: http://localhost:8792/mcp
 
 ### AI Documentation
 
-The `product_requirements/ai_docs/` folder contains:
+The `requirements/ai_docs/` folder contains:
 
 - **`mcp_patterns.md`** - Core MCP development patterns and security practices
 
@@ -82,5 +65,5 @@ The `examples/` folder shows how to create MCP tools.
 
 ### Configuration & Deployment
 
-- **`.dev.vars.example`** - Environment variable template
+- **`.dev`** - Environment variable template (use .dev.example as a starting point)
 - **`CLAUDE.md`** - Implementation guidelines and patterns

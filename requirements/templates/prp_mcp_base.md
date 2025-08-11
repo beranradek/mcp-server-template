@@ -59,7 +59,7 @@ Build a production-ready MCP (Model Context Protocol) server with:
 
 ```yaml
 # CRITICAL MCP PATTERNS - Read these first
-- docfile: product_requirements/ai_docs/mcp_patterns.md
+- docfile: requirements/ai_docs/mcp_patterns.md
   why: Core MCP development patterns, security practices, and error handling
 
 # Code examples
@@ -88,7 +88,7 @@ Build a production-ready MCP (Model Context Protocol) server with:
 ├── src/
 │   ├── index.ts                 # Main MCP server ← STUDY THIS
 │   └── tools/                  # Tools implementation
-├── product_requirements/
+├── requirements/
 │   ├── templates/prp_mcp_base.md  # This template
 │   └── ai_docs/                   # Implementation guides ← READ ALL
 ├── examples/                   # Example tool implementations

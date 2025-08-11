@@ -12,7 +12,7 @@ Example usage: /prp-mcp-create file-manager "MCP server mirroring task master mc
 Create a comprehensive Product Requirement Prompt (PRP) for building Model Context Protocol (MCP) servers.
 
 Before you start ensure that you read these key files to get an understanding about the goal of the PRP:
-product_requirements/templates/prp_mcp_base.md (This base PRP is already partially filled out based on the project structure but please finish it specific to the user's use case for an MCP server)
+requirements/templates/prp_mcp_base.md (This base PRP is already partially filled out based on the project structure but please finish it specific to the user's use case for an MCP server)
 
 ## Users MCP use case: $ARGUMENTS
 
@@ -31,24 +31,24 @@ None of the existing tools will likely be reused and the tools should be created
    - Study existing integration patterns in the codebase
 
 2. **Generate Comprehensive PRP**
-   - Use the specialized `product_requirements/templates/prp_mcp_base.md` template as the foundation
+   - Use the specialized `requirements/templates/prp_mcp_base.md` template as the foundation
    - Customize the template with specific server requirements and functionality
    - Include all necessary context from the codebase patterns and ai_docs
    - Add specific validation loops for MCP server development
    - Include database integration patterns and security considerations
 
 3. **Enhance with AI docs**
-   - The use might have added docs in product_requirements/ai_docs/ directory that you should read
-   - If there are docs in the product_requirements/ai_docs/ directory, review them and take them into context as you build the PRP
+   - The use might have added docs in requirements/ai_docs/ directory that you should read
+   - If there are docs in the requirements/ai_docs/ directory, review them and take them into context as you build the PRP
 
 ## Implementation Details
 
 ### PRP Structure for MCP Servers
 
-The generated PRP uses the specialized template `product_requirements/templates/prp_mcp_base.md` and includes:
+The generated PRP uses the specialized template `requirements/templates/prp_mcp_base.md` and includes:
 
 - **Goal**: Clear description of the MCP server to be built with authentication and database integration
-- **Context**: All necessary documentation including product_requirements/ai_docs/ references and existing codebase patterns
+- **Context**: All necessary documentation including requirements/ai_docs/ references and existing codebase patterns
 - **Implementation Blueprint**: Step-by-step TypeScript tasks
 - **Validation Loop**: Comprehensive MCP-specific testing from compilation to production deployment
 - **Security Considerations**: GitHub OAuth flows, database access patterns, and SQL injection protection
@@ -75,7 +75,7 @@ The generated PRP uses the specialized template `product_requirements/templates/
 
 ## Output
 
-Creates a comprehensive PRP file in the product_requirements/ directory with:
+Creates a comprehensive PRP file in the requirements/ directory with:
 
 - All necessary context and code patterns
 - Step-by-step implementation tasks
@@ -92,7 +92,7 @@ The command ensures:
 
 ## Integration with Existing Patterns
 
-- Uses specialized MCP template from `product_requirements/templates/prp_mcp_base.md`
+- Uses specialized MCP template from `requirements/templates/prp_mcp_base.md`
 - Follows the established directory structure and naming conventions
 - Integrates with existing validation patterns and tools
 - Leverages proven patterns from the current MCP server implementation in `src/`
