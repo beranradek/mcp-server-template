@@ -46,5 +46,5 @@
         /* Skip type checking all .d.ts files. */
         "skipLibCheck": true
     },
-    "exclude": ["example/**/*", "examples/**/*", "tests/**/*"]
+    "exclude": ["example/**/*", "examples/**/*", "tests/**/*", "dist/**/*"]
 }
